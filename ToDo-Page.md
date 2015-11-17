@@ -1,5 +1,5 @@
+## Things written below are tasks that need to be addressed:
 
-## Things written below are tasks that need to be addressed:* **Hookup Battery and RTC ext power**
 
 ### General Project Related:
 * **Bring everything together** - this is in regards to bringing all of the different components into one contiguous use. Accel, writing to flash, and power related things to bring together. Make sure everything is running smooth.
