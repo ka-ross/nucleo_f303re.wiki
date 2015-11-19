@@ -7,7 +7,7 @@
 * **Prep for Field Test** - Assembly and hookup to battery. Also, stick the Breadboard in the enclosure. This also means to make sure the above task is finished.
 
 ### Accel Related:
-* **Counting people**- Make sure the callback is incrementing and also resetting after every write to flash
+* **Counting people**- Make sure the callback ~~is incrementing~~ and also resetting after every write to flash
 * **Absolute versus Relative TEST**
 * **Loop vs. Linked vs. Default Modes for ADXL362**
 * **Eliminating Inactivity Check**
