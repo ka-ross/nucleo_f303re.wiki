@@ -8,10 +8,10 @@
 
 ### Accel Related:
 * **Counting people**- Make sure the callback ~~is incrementing~~ and also resetting after every write to flash
-* **Absolute versus Relative TEST**
+* **Absolute versus Relative TEST** - It's almost certain that we would want Relative over Absolute. This allows us to have any axis changing rather than a single orientation dependency.
 * **Loop vs. Linked vs. Default Modes for ADXL362**
 * **Eliminating Inactivity Check**
-* **Thresholding**
+* **Thresholding** - This will have to be done in time. We do not currently know the sensitivity of our test bench in relation to the test bridge at McCormick's. 
 
 ### Power Related:
 * **Hookup Battery and RTC ext power**
